@@ -1,0 +1,150 @@
+<?php
+
+namespace FlowCatalyst\Generated\Model;
+
+use FlowCatalyst\Generated\Runtime\AdditionalAndPatternProperties;
+use FlowCatalyst\Generated\Runtime\AdditionalPropertiesInterface;
+class UpdateEventTypeRequest implements AdditionalPropertiesInterface
+{
+    use AdditionalAndPatternProperties;
+    /**
+     * @var array
+     */
+    protected $initialized = [];
+    public function isInitialized($property): bool
+    {
+        return array_key_exists($property, $this->initialized);
+    }
+    /**
+     * A URL to the JSON Schema for this object.
+     *
+     * @var string|null
+     */
+    protected $dollarSchema;
+    /**
+     * Events of this type are per-client; absent leaves it unchanged
+     *
+     * @var bool|null
+     */
+    protected $clientScoped;
+    /**
+     * @var string|null
+     */
+    protected $description;
+    /**
+     * @var string|null
+     */
+    protected $name;
+    /**
+     * Storage mode: DURABLE or STREAM; absent leaves it unchanged
+     *
+     * @var string|null
+     */
+    protected $storageMode;
+    /**
+     * A URL to the JSON Schema for this object.
+     *
+     * @return string|null
+     */
+    public function getDollarSchema(): ?string
+    {
+        return $this->dollarSchema;
+    }
+    /**
+     * A URL to the JSON Schema for this object.
+     *
+     * @param string|null $dollarSchema
+     *
+     * @return self
+     */
+    public function setDollarSchema(?string $dollarSchema): self
+    {
+        $this->initialized['dollarSchema'] = true;
+        $this->dollarSchema = $dollarSchema;
+        return $this;
+    }
+    /**
+     * Events of this type are per-client; absent leaves it unchanged
+     *
+     * @return bool|null
+     */
+    public function getClientScoped(): ?bool
+    {
+        return $this->clientScoped;
+    }
+    /**
+     * Events of this type are per-client; absent leaves it unchanged
+     *
+     * @param bool|null $clientScoped
+     *
+     * @return self
+     */
+    public function setClientScoped(?bool $clientScoped): self
+    {
+        $this->initialized['clientScoped'] = true;
+        $this->clientScoped = $clientScoped;
+        return $this;
+    }
+    /**
+     * @return string|null
+     */
+    public function getDescription(): ?string
+    {
+        return $this->description;
+    }
+    /**
+     * @param string|null $description
+     *
+     * @return self
+     */
+    public function setDescription(?string $description): self
+    {
+        $this->initialized['description'] = true;
+        $this->description = $description;
+        return $this;
+    }
+    /**
+     * @return string|null
+     */
+    public function getName(): ?string
+    {
+        return $this->name;
+    }
+    /**
+     * @param string|null $name
+     *
+     * @return self
+     */
+    public function setName(?string $name): self
+    {
+        $this->initialized['name'] = true;
+        $this->name = $name;
+        return $this;
+    }
+    /**
+     * Storage mode: DURABLE or STREAM; absent leaves it unchanged
+     *
+     * @return string|null
+     */
+    public function getStorageMode(): ?string
+    {
+        return $this->storageMode;
+    }
+    /**
+     * Storage mode: DURABLE or STREAM; absent leaves it unchanged
+     *
+     * @param string|null $storageMode
+     *
+     * @return self
+     */
+    public function setStorageMode(?string $storageMode): self
+    {
+        $this->initialized['storageMode'] = true;
+        $this->storageMode = $storageMode;
+        return $this;
+    }
+    public function definedProperties(): array
+    {
+        return ['dollarSchema' => ['$schema', 'getDollarSchema', 'setDollarSchema'], 'clientScoped' => ['clientScoped', 'getClientScoped', 'setClientScoped'], 'description' => ['description', 'getDescription', 'setDescription'], 'name' => ['name', 'getName', 'setName'], 'storageMode' => ['storageMode', 'getStorageMode', 'setStorageMode']];
+    }
+}

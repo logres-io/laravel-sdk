@@ -1,0 +1,292 @@
+<?php
+
+namespace FlowCatalyst\Generated\Model;
+
+use FlowCatalyst\Generated\Runtime\AdditionalAndPatternProperties;
+use FlowCatalyst\Generated\Runtime\AdditionalPropertiesInterface;
+class CreateUserRequest implements AdditionalPropertiesInterface
+{
+    use AdditionalAndPatternProperties;
+    /**
+     * @var array
+     */
+    protected $initialized = [];
+    public function isInitialized($property): bool
+    {
+        return array_key_exists($property, $this->initialized);
+    }
+    /**
+     * A URL to the JSON Schema for this object.
+     *
+     * @var string|null
+     */
+    protected $dollarSchema;
+    /**
+     * @var string|null
+     */
+    protected $clientId;
+    /**
+     * @var string|null
+     */
+    protected $email;
+    /**
+     * @var bool|null
+     */
+    protected $enforcePasswordComplexity;
+    /**
+     * @var bool|null
+     */
+    protected $generatePassword;
+    /**
+     * @var string|null
+     */
+    protected $inviteRedirectUri;
+    /**
+     * @var string|null
+     */
+    protected $name;
+    /**
+     * @var string|null
+     */
+    protected $password;
+    /**
+     * @var bool|null
+     */
+    protected $returnInviteLink;
+    /**
+     * @var string|null
+     */
+    protected $scope;
+    /**
+     * @var bool|null
+     */
+    protected $sendInvitation;
+    /**
+     * @var bool|null
+     */
+    protected $synthetic;
+    /**
+     * A URL to the JSON Schema for this object.
+     *
+     * @return string|null
+     */
+    public function getDollarSchema(): ?string
+    {
+        return $this->dollarSchema;
+    }
+    /**
+     * A URL to the JSON Schema for this object.
+     *
+     * @param string|null $dollarSchema
+     *
+     * @return self
+     */
+    public function setDollarSchema(?string $dollarSchema): self
+    {
+        $this->initialized['dollarSchema'] = true;
+        $this->dollarSchema = $dollarSchema;
+        return $this;
+    }
+    /**
+     * @return string|null
+     */
+    public function getClientId(): ?string
+    {
+        return $this->clientId;
+    }
+    /**
+     * @param string|null $clientId
+     *
+     * @return self
+     */
+    public function setClientId(?string $clientId): self
+    {
+        $this->initialized['clientId'] = true;
+        $this->clientId = $clientId;
+        return $this;
+    }
+    /**
+     * @return string|null
+     */
+    public function getEmail(): ?string
+    {
+        return $this->email;
+    }
+    /**
+     * @param string|null $email
+     *
+     * @return self
+     */
+    public function setEmail(?string $email): self
+    {
+        $this->initialized['email'] = true;
+        $this->email = $email;
+        return $this;
+    }
+    /**
+     * @return bool|null
+     */
+    public function getEnforcePasswordComplexity(): ?bool
+    {
+        return $this->enforcePasswordComplexity;
+    }
+    /**
+     * @param bool|null $enforcePasswordComplexity
+     *
+     * @return self
+     */
+    public function setEnforcePasswordComplexity(?bool $enforcePasswordComplexity): self
+    {
+        $this->initialized['enforcePasswordComplexity'] = true;
+        $this->enforcePasswordComplexity = $enforcePasswordComplexity;
+        return $this;
+    }
+    /**
+     * @return bool|null
+     */
+    public function getGeneratePassword(): ?bool
+    {
+        return $this->generatePassword;
+    }
+    /**
+     * @param bool|null $generatePassword
+     *
+     * @return self
+     */
+    public function setGeneratePassword(?bool $generatePassword): self
+    {
+        $this->initialized['generatePassword'] = true;
+        $this->generatePassword = $generatePassword;
+        return $this;
+    }
+    /**
+     * @return string|null
+     */
+    public function getInviteRedirectUri(): ?string
+    {
+        return $this->inviteRedirectUri;
+    }
+    /**
+     * @param string|null $inviteRedirectUri
+     *
+     * @return self
+     */
+    public function setInviteRedirectUri(?string $inviteRedirectUri): self
+    {
+        $this->initialized['inviteRedirectUri'] = true;
+        $this->inviteRedirectUri = $inviteRedirectUri;
+        return $this;
+    }
+    /**
+     * @return string|null
+     */
+    public function getName(): ?string
+    {
+        return $this->name;
+    }
+    /**
+     * @param string|null $name
+     *
+     * @return self
+     */
+    public function setName(?string $name): self
+    {
+        $this->initialized['name'] = true;
+        $this->name = $name;
+        return $this;
+    }
+    /**
+     * @return string|null
+     */
+    public function getPassword(): ?string
+    {
+        return $this->password;
+    }
+    /**
+     * @param string|null $password
+     *
+     * @return self
+     */
+    public function setPassword(?string $password): self
+    {
+        $this->initialized['password'] = true;
+        $this->password = $password;
+        return $this;
+    }
+    /**
+     * @return bool|null
+     */
+    public function getReturnInviteLink(): ?bool
+    {
+        return $this->returnInviteLink;
+    }
+    /**
+     * @param bool|null $returnInviteLink
+     *
+     * @return self
+     */
+    public function setReturnInviteLink(?bool $returnInviteLink): self
+    {
+        $this->initialized['returnInviteLink'] = true;
+        $this->returnInviteLink = $returnInviteLink;
+        return $this;
+    }
+    /**
+     * @return string|null
+     */
+    public function getScope(): ?string
+    {
+        return $this->scope;
+    }
+    /**
+     * @param string|null $scope
+     *
+     * @return self
+     */
+    public function setScope(?string $scope): self
+    {
+        $this->initialized['scope'] = true;
+        $this->scope = $scope;
+        return $this;
+    }
+    /**
+     * @return bool|null
+     */
+    public function getSendInvitation(): ?bool
+    {
+        return $this->sendInvitation;
+    }
+    /**
+     * @param bool|null $sendInvitation
+     *
+     * @return self
+     */
+    public function setSendInvitation(?bool $sendInvitation): self
+    {
+        $this->initialized['sendInvitation'] = true;
+        $this->sendInvitation = $sendInvitation;
+        return $this;
+    }
+    /**
+     * @return bool|null
+     */
+    public function getSynthetic(): ?bool
+    {
+        return $this->synthetic;
+    }
+    /**
+     * @param bool|null $synthetic
+     *
+     * @return self
+     */
+    public function setSynthetic(?bool $synthetic): self
+    {
+        $this->initialized['synthetic'] = true;
+        $this->synthetic = $synthetic;
+        return $this;
+    }
+    public function definedProperties(): array
+    {
+        return ['dollarSchema' => ['$schema', 'getDollarSchema', 'setDollarSchema'], 'clientId' => ['clientId', 'getClientId', 'setClientId'], 'email' => ['email', 'getEmail', 'setEmail'], 'enforcePasswordComplexity' => ['enforcePasswordComplexity', 'getEnforcePasswordComplexity', 'setEnforcePasswordComplexity'], 'generatePassword' => ['generatePassword', 'getGeneratePassword', 'setGeneratePassword'], 'inviteRedirectUri' => ['inviteRedirectUri', 'getInviteRedirectUri', 'setInviteRedirectUri'], 'name' => ['name', 'getName', 'setName'], 'password' => ['password', 'getPassword', 'setPassword'], 'returnInviteLink' => ['returnInviteLink', 'getReturnInviteLink', 'setReturnInviteLink'], 'scope' => ['scope', 'getScope', 'setScope'], 'sendInvitation' => ['sendInvitation', 'getSendInvitation', 'setSendInvitation'], 'synthetic' => ['synthetic', 'getSynthetic', 'setSynthetic']];
+    }
+}

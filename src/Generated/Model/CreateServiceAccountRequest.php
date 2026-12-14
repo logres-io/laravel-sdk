@@ -1,0 +1,288 @@
+<?php
+
+namespace FlowCatalyst\Generated\Model;
+
+use FlowCatalyst\Generated\Runtime\AdditionalAndPatternProperties;
+use FlowCatalyst\Generated\Runtime\AdditionalPropertiesInterface;
+class CreateServiceAccountRequest implements AdditionalPropertiesInterface
+{
+    use AdditionalAndPatternProperties;
+    /**
+     * @var array
+     */
+    protected $initialized = [];
+    public function isInitialized($property): bool
+    {
+        return array_key_exists($property, $this->initialized);
+    }
+    /**
+     * A URL to the JSON Schema for this object.
+     *
+     * @var string|null
+     */
+    protected $dollarSchema;
+    /**
+     * @var bool|null
+     */
+    protected $allApplications;
+    /**
+     * @var string|null
+     */
+    protected $applicationId;
+    /**
+     * @var list<string>|null
+     */
+    protected $clientIds;
+    /**
+     * @var string|null
+     */
+    protected $code;
+    /**
+     * @var string|null
+     */
+    protected $description;
+    /**
+     * @var string|null
+     */
+    protected $name;
+    /**
+     * Replaces the template's path before the credential name; must lie under the platform's publishing prefix.
+     *
+     * @var string|null
+     */
+    protected $publishBasePath;
+    /**
+     * Also publish the minted credentials to the configured store (Parameter Store). Omitted takes the platform default; true is refused 400 CREDENTIAL_PUBLISHING_UNAVAILABLE when publishing is not configured.
+     *
+     * @var bool|null
+     */
+    protected $publishCredentials;
+    /**
+     * Descriptive tier: ANCHOR (no clientIds), CLIENT (one) or PARTNER (several). Tokens follow the client links, so a scope that disagrees with them is refused 400 SCOPE_REACH_MISMATCH; change both together, or omit it.
+     *
+     * @var string|null
+     */
+    protected $scope;
+    /**
+     * @var WebhookCredentialsDTO|null
+     */
+    protected $webhookCredentials;
+    /**
+     * A URL to the JSON Schema for this object.
+     *
+     * @return string|null
+     */
+    public function getDollarSchema(): ?string
+    {
+        return $this->dollarSchema;
+    }
+    /**
+     * A URL to the JSON Schema for this object.
+     *
+     * @param string|null $dollarSchema
+     *
+     * @return self
+     */
+    public function setDollarSchema(?string $dollarSchema): self
+    {
+        $this->initialized['dollarSchema'] = true;
+        $this->dollarSchema = $dollarSchema;
+        return $this;
+    }
+    /**
+     * @return bool|null
+     */
+    public function getAllApplications(): ?bool
+    {
+        return $this->allApplications;
+    }
+    /**
+     * @param bool|null $allApplications
+     *
+     * @return self
+     */
+    public function setAllApplications(?bool $allApplications): self
+    {
+        $this->initialized['allApplications'] = true;
+        $this->allApplications = $allApplications;
+        return $this;
+    }
+    /**
+     * @return string|null
+     */
+    public function getApplicationId(): ?string
+    {
+        return $this->applicationId;
+    }
+    /**
+     * @param string|null $applicationId
+     *
+     * @return self
+     */
+    public function setApplicationId(?string $applicationId): self
+    {
+        $this->initialized['applicationId'] = true;
+        $this->applicationId = $applicationId;
+        return $this;
+    }
+    /**
+     * @return list<string>|null
+     */
+    public function getClientIds(): ?array
+    {
+        return $this->clientIds;
+    }
+    /**
+     * @param list<string>|null $clientIds
+     *
+     * @return self
+     */
+    public function setClientIds(?array $clientIds): self
+    {
+        $this->initialized['clientIds'] = true;
+        $this->clientIds = $clientIds;
+        return $this;
+    }
+    /**
+     * @return string|null
+     */
+    public function getCode(): ?string
+    {
+        return $this->code;
+    }
+    /**
+     * @param string|null $code
+     *
+     * @return self
+     */
+    public function setCode(?string $code): self
+    {
+        $this->initialized['code'] = true;
+        $this->code = $code;
+        return $this;
+    }
+    /**
+     * @return string|null
+     */
+    public function getDescription(): ?string
+    {
+        return $this->description;
+    }
+    /**
+     * @param string|null $description
+     *
+     * @return self
+     */
+    public function setDescription(?string $description): self
+    {
+        $this->initialized['description'] = true;
+        $this->description = $description;
+        return $this;
+    }
+    /**
+     * @return string|null
+     */
+    public function getName(): ?string
+    {
+        return $this->name;
+    }
+    /**
+     * @param string|null $name
+     *
+     * @return self
+     */
+    public function setName(?string $name): self
+    {
+        $this->initialized['name'] = true;
+        $this->name = $name;
+        return $this;
+    }
+    /**
+     * Replaces the template's path before the credential name; must lie under the platform's publishing prefix.
+     *
+     * @return string|null
+     */
+    public function getPublishBasePath(): ?string
+    {
+        return $this->publishBasePath;
+    }
+    /**
+     * Replaces the template's path before the credential name; must lie under the platform's publishing prefix.
+     *
+     * @param string|null $publishBasePath
+     *
+     * @return self
+     */
+    public function setPublishBasePath(?string $publishBasePath): self
+    {
+        $this->initialized['publishBasePath'] = true;
+        $this->publishBasePath = $publishBasePath;
+        return $this;
+    }
+    /**
+     * Also publish the minted credentials to the configured store (Parameter Store). Omitted takes the platform default; true is refused 400 CREDENTIAL_PUBLISHING_UNAVAILABLE when publishing is not configured.
+     *
+     * @return bool|null
+     */
+    public function getPublishCredentials(): ?bool
+    {
+        return $this->publishCredentials;
+    }
+    /**
+     * Also publish the minted credentials to the configured store (Parameter Store). Omitted takes the platform default; true is refused 400 CREDENTIAL_PUBLISHING_UNAVAILABLE when publishing is not configured.
+     *
+     * @param bool|null $publishCredentials
+     *
+     * @return self
+     */
+    public function setPublishCredentials(?bool $publishCredentials): self
+    {
+        $this->initialized['publishCredentials'] = true;
+        $this->publishCredentials = $publishCredentials;
+        return $this;
+    }
+    /**
+     * Descriptive tier: ANCHOR (no clientIds), CLIENT (one) or PARTNER (several). Tokens follow the client links, so a scope that disagrees with them is refused 400 SCOPE_REACH_MISMATCH; change both together, or omit it.
+     *
+     * @return string|null
+     */
+    public function getScope(): ?string
+    {
+        return $this->scope;
+    }
+    /**
+     * Descriptive tier: ANCHOR (no clientIds), CLIENT (one) or PARTNER (several). Tokens follow the client links, so a scope that disagrees with them is refused 400 SCOPE_REACH_MISMATCH; change both together, or omit it.
+     *
+     * @param string|null $scope
+     *
+     * @return self
+     */
+    public function setScope(?string $scope): self
+    {
+        $this->initialized['scope'] = true;
+        $this->scope = $scope;
+        return $this;
+    }
+    /**
+     * @return WebhookCredentialsDTO|null
+     */
+    public function getWebhookCredentials(): ?WebhookCredentialsDTO
+    {
+        return $this->webhookCredentials;
+    }
+    /**
+     * @param WebhookCredentialsDTO|null $webhookCredentials
+     *
+     * @return self
+     */
+    public function setWebhookCredentials(?WebhookCredentialsDTO $webhookCredentials): self
+    {
+        $this->initialized['webhookCredentials'] = true;
+        $this->webhookCredentials = $webhookCredentials;
+        return $this;
+    }
+    public function definedProperties(): array
+    {
+        return ['dollarSchema' => ['$schema', 'getDollarSchema', 'setDollarSchema'], 'allApplications' => ['allApplications', 'getAllApplications', 'setAllApplications'], 'applicationId' => ['applicationId', 'getApplicationId', 'setApplicationId'], 'clientIds' => ['clientIds', 'getClientIds', 'setClientIds'], 'code' => ['code', 'getCode', 'setCode'], 'description' => ['description', 'getDescription', 'setDescription'], 'name' => ['name', 'getName', 'setName'], 'publishBasePath' => ['publishBasePath', 'getPublishBasePath', 'setPublishBasePath'], 'publishCredentials' => ['publishCredentials', 'getPublishCredentials', 'setPublishCredentials'], 'scope' => ['scope', 'getScope', 'setScope'], 'webhookCredentials' => ['webhookCredentials', 'getWebhookCredentials', 'setWebhookCredentials']];
+    }
+}
